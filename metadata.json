@@ -1,0 +1,8 @@
+{
+  "name": "FleetManager",
+  "description": "A comprehensive driver companion app for fleet management, featuring manifest tracking, pickup checklists, and digital proof of delivery.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
